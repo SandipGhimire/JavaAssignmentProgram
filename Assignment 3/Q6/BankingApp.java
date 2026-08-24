@@ -47,7 +47,7 @@ class Account {
     }
 
     public void transferTo(Account target, double amount) throws InsufficientBalanceException {
-        this.withdraw(amount);   // may throw InsufficientBalanceException / InvalidAmountException
+        this.withdraw(amount);
         target.deposit(amount);
     }
 }
